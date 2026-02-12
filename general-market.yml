@@ -32,6 +32,18 @@ modules:
       - "security"
       - "instructions"
       - "all"
+
+  - name: "secdevai"
+    description: "Enhanced code review for secure development and security research"
+    version: "0.1.1"
+    repository: "https://github.com/RedHatProductSecurity/secdevai"
+    path: /lola-module
+    tags:
+      - "security"
+      - "owasp"
+      - "openssf"
+      - "bandit"
+      - "all"
 # Example module entry:
 #
 # - name: "your-module"
