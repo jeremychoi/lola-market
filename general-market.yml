@@ -37,7 +37,7 @@ modules:
     description: "Enhanced code review for secure development and security research"
     version: "0.1.1"
     repository: "https://github.com/RedHatProductSecurity/secdevai"
-    path: /lola-module
+    path: lola-module
     tags:
       - "security"
       - "owasp"
